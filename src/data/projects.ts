@@ -108,6 +108,7 @@ export const projects: Project[] = [
     category: 'Plataformas',
     stack: ['SQL Server', 'Express', 'TypeScript', 'React'],
     highlights: ['9 módulos de punta a punta', '114 pruebas de integración en la API', '20 pruebas e2e en navegador'],
+    demo: 'https://demos.alyron.dev/shopcart/',
   },
   {
     slug: 'sistema-inventario', name: 'Sistema de inventario',
