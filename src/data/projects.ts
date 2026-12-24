@@ -138,6 +138,15 @@ export const projects: Project[] = [
     demo: 'https://demos.alyron.dev/md-reader/',
   },
   {
+    slug: 'cartas', name: 'Cartas',
+    tagline: 'Carta interactiva con escena animada.',
+    description: 'Una carta que se abre en un cuarto ilustrado: lacre, cámara, constelaciones y música sintetizada. Demo con texto de ejemplo.',
+    category: 'Herramientas',
+    stack: ['React', 'TypeScript', 'Vite', 'Remotion', 'Canvas 2D', 'WebAudio', 'Vitest'],
+    highlights: ['Escena en Canvas 2D y CSS 3D, sin motor de juego', 'Música sintetizada con WebAudio, sin archivos de audio', 'Gestos táctiles y cámara que recorre las figuras'],
+    demo: 'https://demos.alyron.dev/cartas/',
+  },
+  {
     slug: 'alyron-view', name: 'Alyron View',
     tagline: 'Observabilidad para un VPS.',
     description: 'Paneles de VPS, apps, deploys, alertas y logs.',
