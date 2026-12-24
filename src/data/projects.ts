@@ -30,7 +30,7 @@ export const projects: Project[] = [
       { src: 'gustello-mesas.webp', label: 'Plano de mesas' },
       { src: 'gustello-catalogo.webp', label: 'Catálogo' },
     ],
-    demo: 'https://torriderwave.github.io/demos/gustello/',
+    demo: 'https://demos.alyron.dev/gustello/',
     note: 'Monorepo: una API y tres apps con tipos compartidos.',
   },
   {
@@ -47,7 +47,7 @@ export const projects: Project[] = [
       { src: 'havren-usuarios.webp', label: 'Usuarios' },
       { src: 'havren-landing.webp', label: 'Landing' },
     ],
-    demo: 'https://torriderwave.github.io/demos/havren/',
+    demo: 'https://demos.alyron.dev/havren/',
     note: 'Un mismo sistema para varios colegios; solo cambia la configuración.',
   },
   {
@@ -57,6 +57,7 @@ export const projects: Project[] = [
     category: 'Seguridad / Tiempo real',
     stack: ['Rust', 'axum', 'WebSocket', 'React', 'Vite', 'WASM', 'MLS'],
     highlights: ['Cripto propia: AEAD, Ed25519, KEM híbrido, MLS', 'Gateway en Rust: auth, relay WebSocket, TTL', 'Cliente web con CSP estricta y SRI'],
+    demo: 'https://demos.alyron.dev/mconnect/',
   },
   {
     slug: 'soma-staking', name: 'SOMA Staking', featured: true,
@@ -89,6 +90,7 @@ export const projects: Project[] = [
     category: 'Plataformas',
     stack: ['Node.js', 'SQLite', 'WhatsApp', 'GPS', 'Recurrente'],
     highlights: ['Tres roles: cliente, tienda, conductor', 'GPS de alta precisión', 'Avisos de estado por WhatsApp'],
+    demo: 'https://demos.alyron.dev/entregas/',
   },
   {
     slug: 'punto-de-venta', name: 'Punto de venta',
@@ -97,6 +99,7 @@ export const projects: Project[] = [
     category: 'Negocios / POS',
     stack: ['Fastify', 'SQLite', 'React', 'Vite'],
     highlights: ['Dinero en centavos enteros', 'SQLite nativo de Node, sin dependencias nativas'],
+    demo: 'https://demos.alyron.dev/punto-de-venta/',
   },
   {
     slug: 'shopcart', name: 'ShopCart',
@@ -113,6 +116,7 @@ export const projects: Project[] = [
     category: 'Negocios / POS',
     stack: ['Next.js', 'Drizzle', 'Docker', 'pnpm'],
     highlights: ['Documento de arquitectura incluido'],
+    demo: 'https://demos.alyron.dev/inventario/',
   },
   {
     slug: 'aetherreader', name: 'AetherReader',
@@ -121,6 +125,7 @@ export const projects: Project[] = [
     category: 'Herramientas',
     stack: ['React', 'Node.js', 'PostgreSQL', '3D', 'Docker'],
     highlights: ['Biblioteca y progreso de lectura', 'Escaneo de carpetas locales'],
+    demo: 'https://demos.alyron.dev/aetherreader/',
   },
   {
     slug: 'md-reader', name: 'MD Reader',
@@ -129,6 +134,7 @@ export const projects: Project[] = [
     category: 'Herramientas',
     stack: ['Tauri', 'Rust', 'React', 'TypeScript', 'Vite'],
     highlights: ['App de escritorio ligera con Tauri'],
+    demo: 'https://demos.alyron.dev/md-reader/',
   },
   {
     slug: 'alyron-view', name: 'Alyron View',
@@ -137,6 +143,7 @@ export const projects: Project[] = [
     category: 'Infraestructura',
     stack: ['Grafana', 'Prometheus', 'Loki', 'Alloy', 'Alertmanager', 'Caddy', 'Docker'],
     highlights: ['Métricas, logs y alertas unificadas', 'Checks externos con Blackbox'],
+    demo: 'https://demos.alyron.dev/alyron-view/',
   },
   {
     slug: 'casino-online', name: 'Casino Online',
