@@ -139,11 +139,11 @@ export const projects: Project[] = [
   },
   {
     slug: 'cartas', name: 'Cartas',
-    tagline: 'Carta interactiva con escena animada.',
-    description: 'Una carta que se abre en un cuarto ilustrado: lacre, cámara, constelaciones y música sintetizada. Demo con texto de ejemplo.',
+    tagline: 'Carta en una caja de música de papel perforado.',
+    description: 'Una caja de música de manivela, de latón y nogal, lee una tira de papel perforado: cada vuelta saca la siguiente frase y toca su melodía. Demo con texto de ejemplo.',
     category: 'Herramientas',
-    stack: ['React', 'TypeScript', 'Vite', 'Remotion', 'Canvas 2D', 'WebAudio', 'Vitest'],
-    highlights: ['Escena en Canvas 2D y CSS 3D, sin motor de juego', 'Música sintetizada con WebAudio, sin archivos de audio', 'Gestos táctiles y cámara que recorre las figuras'],
+    stack: ['HTML', 'CSS', 'JavaScript', 'WebAudio', 'SVG'],
+    highlights: ['Sitio estático con HTML, CSS y JS propios, sin librerías ni peticiones externas', 'Melodías sintetizadas con WebAudio, apagadas por defecto', 'Accesible: texto completo en el DOM, panel «Leer texto», movimiento reducido y versión sin JS'],
     demo: 'https://demos.alyron.dev/cartas/',
   },
   {
